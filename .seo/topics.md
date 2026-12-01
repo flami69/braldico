@@ -10,7 +10,7 @@ candy-bar-evenimente-brasov, pretul-painii-brasov-2026, cozonac-craciun-brasov, 
 paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov
 
 ## Coadă
-- [todo] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă
+- [done] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă (publicat 2026-12-01)
 - [todo] cum-pastrezi-painea-proaspata | cum păstrezi pâinea proaspătă | oricând | pungă, cutie, frigider vs congelator, cum o reîmprospătezi
 - [todo] se-poate-congela-painea | se poate congela pâinea | oricând | cum congelezi și decongelezi pâinea și patiseria corect
 - [todo] cum-recunosti-painea-proaspata | cum recunoști pâinea proaspătă | oricând | coajă, miez, miros, etichetă, data producției
