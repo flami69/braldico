@@ -7,7 +7,8 @@ cu 3–8 săptămâni înainte de sezon. Nu adăuga subiecte noi fără aprobare
 ## Existente (nu le dubla)
 brutarie-brasov, furnizor-paine-firme-brasov, patiserie-cofetarie-brasov, torturi-la-comanda-brasov,
 candy-bar-evenimente-brasov, pretul-painii-brasov-2026, cozonac-craciun-brasov, paine-fara-sare-brasov,
-paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov
+paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov, prajituri-craciun-revelion-brasov,
+tort-de-nunta-brasov
 
 ## Coadă
 - [done] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă (publicat 2026-12-01)
@@ -19,7 +20,7 @@ paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov
 - [todo] maia-vs-drojdie | maia sau drojdie | oricând | cum se dospește pâinea, diferențe de gust și textură, explicat simplu
 - [todo] alergeni-produse-panificatie | alergeni în pâine și prăjituri | oricând | cei 14 alergeni UE, unde apar în panificație, cum întrebi la cumpărare
 - [todo] tort-de-botez-brasov | tort de botez Brașov | oricând | idei, culori, mărime după invitați, termen, cum comanzi
-- [todo] tort-de-nunta-brasov | tort de nuntă Brașov | 01-06 | etaje, porții, degustare, termen, tort + Candy Bar
+- [done] tort-de-nunta-brasov | tort de nuntă Brașov | 01-06 | etaje, porții, degustare, termen, tort + Candy Bar (publicat 2026-12-02)
 - [todo] tort-pentru-copii-brasov | tort pentru copii Brașov | oricând | teme, decor, alergii, porții mici, ce să eviți
 - [todo] tort-cu-poza | tort cu poză | oricând | cum funcționează imprimarea pe tort, ce poze merg, cum o trimiți pe WhatsApp
 - [todo] fondant-vs-crema-tort | tort cu fondant sau cu cremă | oricând | aspect, gust, rezistență la căldură, transport
