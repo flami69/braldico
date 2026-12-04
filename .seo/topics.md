@@ -8,7 +8,7 @@ cu 3–8 săptămâni înainte de sezon. Nu adăuga subiecte noi fără aprobare
 brutarie-brasov, furnizor-paine-firme-brasov, patiserie-cofetarie-brasov, torturi-la-comanda-brasov,
 candy-bar-evenimente-brasov, pretul-painii-brasov-2026, cozonac-craciun-brasov, paine-fara-sare-brasov,
 paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov, prajituri-craciun-revelion-brasov,
-tort-de-nunta-brasov
+tort-de-nunta-brasov, prajituri-de-post
 
 ## Coadă
 - [done] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă (publicat 2026-12-01)
@@ -25,7 +25,7 @@ tort-de-nunta-brasov
 - [todo] tort-cu-poza | tort cu poză | oricând | cum funcționează imprimarea pe tort, ce poze merg, cum o trimiți pe WhatsApp
 - [todo] fondant-vs-crema-tort | tort cu fondant sau cu cremă | oricând | aspect, gust, rezistență la căldură, transport
 - [todo] cum-transporti-un-tort | cum transporți un tort | 05-09 | mașină, temperatură, cutie, tort pe etaje
-- [todo] prajituri-de-post | prăjituri de post Brașov | 11-04 | ce înseamnă de post, ce variante există, când se cer (Crăciun, Paște)
+- [done] prajituri-de-post | prăjituri de post Brașov | 11-04 | ce înseamnă de post, ce variante există, când se cer (Crăciun, Paște) (publicat 2026-12-04)
 - [todo] pasca-de-paste-brasov | pască de Paște Brașov | 02-04 | ce este pasca, tradiție, câtă îți trebuie, când comanzi
 - [todo] cozonac-de-paste-brasov | cozonac de Paște Brașov | 02-04 | diferențe față de cel de Crăciun, comandă, păstrare
 - [todo] dulciuri-1-iunie-copii | dulciuri pentru 1 Iunie | 04-05 | dulciuri pentru petreceri de copii, grădinițe, after-school-uri
