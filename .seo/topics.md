@@ -8,11 +8,12 @@ cu 3–8 săptămâni înainte de sezon. Nu adăuga subiecte noi fără aprobare
 brutarie-brasov, furnizor-paine-firme-brasov, patiserie-cofetarie-brasov, torturi-la-comanda-brasov,
 candy-bar-evenimente-brasov, pretul-painii-brasov-2026, cozonac-craciun-brasov, paine-fara-sare-brasov,
 paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov, prajituri-craciun-revelion-brasov,
-tort-de-nunta-brasov, prajituri-de-post, pasca-de-paste-brasov, cozonac-de-paste-brasov
+tort-de-nunta-brasov, prajituri-de-post, pasca-de-paste-brasov, cozonac-de-paste-brasov,
+cum-pastrezi-painea-proaspata
 
 ## Coadă
 - [done] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă (publicat 2026-12-01)
-- [todo] cum-pastrezi-painea-proaspata | cum păstrezi pâinea proaspătă | oricând | pungă, cutie, frigider vs congelator, cum o reîmprospătezi
+- [done] cum-pastrezi-painea-proaspata | cum păstrezi pâinea proaspătă | oricând | pungă, cutie, frigider vs congelator, cum o reîmprospătezi (publicat 2026-12-15)
 - [todo] se-poate-congela-painea | se poate congela pâinea | oricând | cum congelezi și decongelezi pâinea și patiseria corect
 - [todo] cum-recunosti-painea-proaspata | cum recunoști pâinea proaspătă | oricând | coajă, miez, miros, etichetă, data producției
 - [todo] paine-de-secara | pâine de secară | oricând | ce este, diferențe față de pâinea neagră și integrală, gust, utilizări
