@@ -20,7 +20,7 @@ Site live: https://flami69.github.io/braldico/ — o rulare = UN articol nou.
 
 ## 4. Plan, scriere, editare (`<slug>.html` în rădăcina repo-ului)
 - Fă întâi planul: H1, caseta „Pe scurt”, 6–9 H2-uri formulate ca întrebările reale găsite la cercetare, unde intră tabelul și lista de verificare, ce întrebări intră la FAQ.
-- Copiază EXACT structura unui articol existent (ex. `torturi-la-comanda-brasov.html`): același `<head>` (title ≤ 65 caractere cu cuvântul-cheie + „Brașov” unde e natural, meta description ≤ 160 de caractere care promite un răspuns concret, canonical, Open Graph), același header, același footer, `consent.js` + `script.js`.
+- Copiază EXACT structura unui articol existent (ex. `torturi-la-comanda-brasov.html`): același `<head>`, care începe OBLIGATORIU cu blocul Consent Mode + Google Tag Manager (GTM-KBRCF5MK), copiat neschimbat, o singură dată (title ≤ 65 caractere cu cuvântul-cheie + „Brașov” unde e natural, meta description ≤ 160 de caractere care promite un răspuns concret, canonical, Open Graph), același header, același footer, `consent.js` + `script.js`.
 - Româna corectă, naturală, cu diacritice (ș, ț cu virgulă), ton cald și practic, ca un meșter brutar care explică unui client. Fraze scurte, paragrafe de 2–4 rânduri, fără clișee de tip „în lumea de azi”, „nu este un secret că”, fără repetarea mecanică a cuvântului-cheie.
 - Lungimea o dă subiectul: de regulă 1.400–2.200 de cuvinte. Mai bine 1.400 de cuvinte dense decât 2.200 cu umplutură.
 - Structură AEO: breadcrumb, H1 cu cuvântul-cheie, caseta „Pe scurt” (2–3 propoziții care răspund complet la întrebarea principală, citabile singure), fiecare H2 începe cu un răspuns direct de 1–2 propoziții, apoi detaliile; cel puțin un tabel și o listă; 5–6 întrebări frecvente cu răspunsuri de 2–4 propoziții.
@@ -44,6 +44,7 @@ Dacă un criteriu e sub 4: rescrie secțiunea și renotează (maximum 2 runde). 
 Verificări tehnice:
 - Toate blocurile JSON-LD se parsează; FAQPage are exact întrebările de pe pagină.
 - Toate linkurile `.html` interne duc la fișiere existente; linkurile externe răspund (HTTP 200/301).
+- Pagina conține exact o dată `GTM-KBRCF5MK`, imediat după `<head>`, precedat de blocul Consent Mode.
 - Title ≤ 65 de caractere, meta description ≤ 160; un singur H1; nu există text în engleză sau placeholder.
 - Deschide pagina local (de ex. `python3 -m http.server` dintr-o copie în scratchpad) și verifică în browser că arată ca celelalte articole, pe desktop și la lățime de telefon (375px), fără elemente care ies din ecran.
 

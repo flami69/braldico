@@ -2,8 +2,9 @@
 // which is strictly necessary to remember it. Google Maps and Google Analytics
 // load only with consent.
 
-// Google Analytics 4 — paste your Measurement ID here (e.g. "G-XXXXXXXXXX").
-// While empty, Analytics never loads.
+// Google Analytics runs through Google Tag Manager (GTM-KBRCF5MK, loaded in every page's <head>
+// with Consent Mode defaults). Configure GA4 inside GTM and leave this EMPTY: filling it in
+// would load a second Google tag on each page.
 const GA_MEASUREMENT_ID = "";
 
 (() => {
@@ -17,10 +18,19 @@ const GA_MEASUREMENT_ID = "";
     } catch (e) {}
     return null;
   };
+  // Tell Google tags (via Tag Manager) what the visitor chose
+  const updateGoogleConsent = (analytics) => {
+    if (typeof window.gtag === "function") {
+      gtag("consent", "update", { analytics_storage: analytics ? "granted" : "denied" });
+    }
+    (window.dataLayer = window.dataLayer || []).push({ event: "consent_update", analytics_consent: !!analytics });
+  };
+
   const save = (maps, analytics) => {
     const prev = read();
     const c = { maps, analytics, date: Date.now() };
     try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {}
+    updateGoogleConsent(analytics);
     hide();
     apply(c);
     const withdrawn = prev && ((prev.maps && !maps) || (prev.analytics && !analytics));
@@ -50,7 +60,12 @@ const GA_MEASUREMENT_ID = "";
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_MEASUREMENT_ID;
     document.head.appendChild(s);
   }
-  const track = (name, params) => { if (gaLoaded) gtag("event", name, params); };
+  // Events go to the dataLayer, so GTM can turn them into GA4 events (they only reach Google if the
+  // visitor accepted statistics, because the GA tags in GTM respect Consent Mode).
+  const track = (name, params) => {
+    (window.dataLayer = window.dataLayer || []).push({ event: name, ...params });
+    if (gaLoaded) gtag("event", name, params);
+  };
 
   function deleteGaCookies() {
     const host = location.hostname;

@@ -1,6 +1,29 @@
 <!doctype html>
 <html lang="ro">
 <head>
+  <!-- Consent Mode: Google tags stay off until the visitor accepts (must run before the Google tag) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function () {
+      var c = null;
+      try { c = JSON.parse(localStorage.getItem("braldico-consent-v2")); } catch (e) {}
+      var ok = c && Date.now() - c.date < 15552000000 && c.analytics;
+      gtag("consent", "default", {
+        ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
+        analytics_storage: ok ? "granted" : "denied",
+        functionality_storage: "denied", personalization_storage: "denied",
+        security_storage: "granted", wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Google tag (Google Tag Manager GTM-KBRCF5MK) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KBRCF5MK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politica de confidențialitate — Braldico</title>
@@ -35,7 +58,7 @@
       <div class="container">
         <p class="eyebrow">Informații legale</p>
         <h1>Politica de confidențialitate</h1>
-        <p class="legal-updated">Ultima actualizare: 13 octombrie 2026</p>
+        <p class="legal-updated">Ultima actualizare: 17 decembrie 2026</p>
       </div>
     </div>
     <article class="container legal-body">
@@ -85,7 +108,7 @@
       <ul>
         <li>furnizorii noștri de servicii: găzduirea site-ului (în prezent GitHub, Inc. — serviciul GitHub Pages), servicii de e-mail, contabilitate, precum și Supabase, Inc. (stocarea listei de abonați la newsletter);</li>
         <li>WhatsApp Ireland Ltd. (grupul Meta), dacă alegi să ne contactezi pe WhatsApp; mesajele sunt prelucrate conform <a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener">politicii de confidențialitate WhatsApp</a>;</li>
-        <li>Google Ireland Ltd. / Google LLC (Google Analytics și Google Maps), numai dacă ți-ai dat acordul; pentru Google Analytics, Google acționează ca persoană împuternicită, iar funcțiile de publicitate sunt dezactivate;</li>
+        <li>Google Ireland Ltd. / Google LLC (Google Tag Manager, Google Analytics și Google Maps); Google Tag Manager se încarcă pe toate paginile, dar scripturile de statistică și harta rulează numai dacă ți-ai dat acordul; pentru Google Analytics, Google acționează ca persoană împuternicită, iar funcțiile de publicitate sunt dezactivate;</li>
         <li>autorități publice, atunci când legea ne obligă.</li>
       </ul>
 

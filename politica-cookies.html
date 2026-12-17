@@ -1,6 +1,29 @@
 <!doctype html>
 <html lang="ro">
 <head>
+  <!-- Consent Mode: Google tags stay off until the visitor accepts (must run before the Google tag) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function () {
+      var c = null;
+      try { c = JSON.parse(localStorage.getItem("braldico-consent-v2")); } catch (e) {}
+      var ok = c && Date.now() - c.date < 15552000000 && c.analytics;
+      gtag("consent", "default", {
+        ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
+        analytics_storage: ok ? "granted" : "denied",
+        functionality_storage: "denied", personalization_storage: "denied",
+        security_storage: "granted", wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Google tag (Google Tag Manager GTM-KBRCF5MK) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KBRCF5MK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politica de cookie-uri — Braldico</title>
@@ -35,7 +58,7 @@
       <div class="container">
         <p class="eyebrow">Informații legale</p>
         <h1>Politica de cookie-uri</h1>
-        <p class="legal-updated">Ultima actualizare: 13 octombrie 2026</p>
+        <p class="legal-updated">Ultima actualizare: 17 decembrie 2026</p>
       </div>
     </div>
     <article class="container legal-body">
@@ -52,6 +75,7 @@
           <thead><tr><th>Nume / furnizor</th><th>Tip</th><th>Scop</th><th>Durată</th></tr></thead>
           <tbody>
             <tr><td><code>braldico-consent-v2</code><br>Braldico (localStorage)</td><td>Strict necesar</td><td>Memorează alegerea ta privind cookie-urile, ca să nu te întrebăm la fiecare vizită.</td><td>6 luni</td></tr>
+            <tr><td>Google Tag Manager<br>Google Ireland Ltd. / Google LLC</td><td>Instrument tehnic</td><td>Încarcă scripturile de măsurare (Google Analytics) și le transmite alegerea ta privind cookie-urile. Nu setează cookie-uri proprii; scripturile de statistică rulează doar dacă accepți categoria „Statistici”.</td><td>—</td></tr>
             <tr><td><code>_ga</code><br>Google Analytics<br>Google Ireland Ltd. / Google LLC</td><td>Statistică — doar cu acord</td><td>Distinge vizitatorii unici, pentru statistici agregate despre folosirea site-ului.</td><td>2 ani</td></tr>
             <tr><td><code>_ga_&lt;ID&gt;</code><br>Google Analytics</td><td>Statistică — doar cu acord</td><td>Păstrează starea sesiunii de navigare, pentru statistici.</td><td>2 ani</td></tr>
             <tr><td>Google Maps<br>Google Ireland Ltd. / Google LLC</td><td>Terță parte — doar cu acord</td><td>Afișează harta cu locația noastră. Google poate seta cookie-uri (de exemplu <code>NID</code>, <code>AEC</code>) și preia adresa IP.</td><td>Stabilită de Google, de regulă până la 6 luni</td></tr>

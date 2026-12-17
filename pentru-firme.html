@@ -1,6 +1,29 @@
 <!doctype html>
 <html lang="ro">
 <head>
+  <!-- Consent Mode: Google tags stay off until the visitor accepts (must run before the Google tag) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function () {
+      var c = null;
+      try { c = JSON.parse(localStorage.getItem("braldico-consent-v2")); } catch (e) {}
+      var ok = c && Date.now() - c.date < 15552000000 && c.analytics;
+      gtag("consent", "default", {
+        ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
+        analytics_storage: ok ? "granted" : "denied",
+        functionality_storage: "denied", personalization_storage: "denied",
+        security_storage: "granted", wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Google tag (Google Tag Manager GTM-KBRCF5MK) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KBRCF5MK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pentru firme — Braldico, furnizor de pâine în județul Brașov</title>
