@@ -9,12 +9,12 @@ brutarie-brasov, furnizor-paine-firme-brasov, patiserie-cofetarie-brasov, tortur
 candy-bar-evenimente-brasov, pretul-painii-brasov-2026, cozonac-craciun-brasov, paine-fara-sare-brasov,
 paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov, prajituri-craciun-revelion-brasov,
 tort-de-nunta-brasov, prajituri-de-post, pasca-de-paste-brasov, cozonac-de-paste-brasov,
-cum-pastrezi-painea-proaspata
+cum-pastrezi-painea-proaspata, se-poate-congela-painea
 
 ## Coadă
 - [done] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă (publicat 2026-12-01)
 - [done] cum-pastrezi-painea-proaspata | cum păstrezi pâinea proaspătă | oricând | pungă, cutie, frigider vs congelator, cum o reîmprospătezi (publicat 2026-12-15)
-- [todo] se-poate-congela-painea | se poate congela pâinea | oricând | cum congelezi și decongelezi pâinea și patiseria corect
+- [done] se-poate-congela-painea | se poate congela pâinea | oricând | cum congelezi și decongelezi pâinea și patiseria corect (publicat 2026-12-17)
 - [todo] cum-recunosti-painea-proaspata | cum recunoști pâinea proaspătă | oricând | coajă, miez, miros, etichetă, data producției
 - [todo] paine-de-secara | pâine de secară | oricând | ce este, diferențe față de pâinea neagră și integrală, gust, utilizări
 - [todo] paine-pe-vatra-vs-paine-la-tava | pâine pe vatră vs pâine la tavă | oricând | diferențe de coacere, coajă, formă, utilizare
