@@ -9,7 +9,8 @@ brutarie-brasov, furnizor-paine-firme-brasov, patiserie-cofetarie-brasov, tortur
 candy-bar-evenimente-brasov, pretul-painii-brasov-2026, cozonac-craciun-brasov, paine-fara-sare-brasov,
 paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov, prajituri-craciun-revelion-brasov,
 tort-de-nunta-brasov, prajituri-de-post, pasca-de-paste-brasov, cozonac-de-paste-brasov,
-cum-pastrezi-painea-proaspata, se-poate-congela-painea, cum-recunosti-painea-proaspata, paine-de-secara
+cum-pastrezi-painea-proaspata, se-poate-congela-painea, cum-recunosti-painea-proaspata, paine-de-secara,
+paine-pe-vatra-vs-paine-la-tava
 
 ## Coadă
 - [done] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă (publicat 2026-12-01)
@@ -17,7 +18,7 @@ cum-pastrezi-painea-proaspata, se-poate-congela-painea, cum-recunosti-painea-pro
 - [done] se-poate-congela-painea | se poate congela pâinea | oricând | cum congelezi și decongelezi pâinea și patiseria corect (publicat 2026-12-17)
 - [done] cum-recunosti-painea-proaspata | cum recunoști pâinea proaspătă | oricând | coajă, miez, miros, etichetă, data producției (publicat 2026-12-18)
 - [done] paine-de-secara | pâine de secară | oricând | ce este, diferențe față de pâinea neagră și integrală, gust, utilizări (publicat 2026-12-21)
-- [todo] paine-pe-vatra-vs-paine-la-tava | pâine pe vatră vs pâine la tavă | oricând | diferențe de coacere, coajă, formă, utilizare
+- [done] paine-pe-vatra-vs-paine-la-tava | pâine pe vatră vs pâine la tavă | oricând | diferențe de coacere, coajă, formă, utilizare (publicat 2026-12-24)
 - [todo] maia-vs-drojdie | maia sau drojdie | oricând | cum se dospește pâinea, diferențe de gust și textură, explicat simplu
 - [todo] alergeni-produse-panificatie | alergeni în pâine și prăjituri | oricând | cei 14 alergeni UE, unde apar în panificație, cum întrebi la cumpărare
 - [todo] tort-de-botez-brasov | tort de botez Brașov | oricând | idei, culori, mărime după invitați, termen, cum comanzi
