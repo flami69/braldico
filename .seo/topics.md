@@ -10,7 +10,7 @@ candy-bar-evenimente-brasov, pretul-painii-brasov-2026, cozonac-craciun-brasov, 
 paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov, prajituri-craciun-revelion-brasov,
 tort-de-nunta-brasov, prajituri-de-post, pasca-de-paste-brasov, cozonac-de-paste-brasov,
 cum-pastrezi-painea-proaspata, se-poate-congela-painea, cum-recunosti-painea-proaspata, paine-de-secara,
-paine-pe-vatra-vs-paine-la-tava, maia-vs-drojdie
+paine-pe-vatra-vs-paine-la-tava, maia-vs-drojdie, alergeni-produse-panificatie
 
 ## Coadă
 - [done] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă (publicat 2026-12-01)
@@ -20,7 +20,7 @@ paine-pe-vatra-vs-paine-la-tava, maia-vs-drojdie
 - [done] paine-de-secara | pâine de secară | oricând | ce este, diferențe față de pâinea neagră și integrală, gust, utilizări (publicat 2026-12-21)
 - [done] paine-pe-vatra-vs-paine-la-tava | pâine pe vatră vs pâine la tavă | oricând | diferențe de coacere, coajă, formă, utilizare (publicat 2026-12-24)
 - [done] maia-vs-drojdie | maia sau drojdie | oricând | cum se dospește pâinea, diferențe de gust și textură, explicat simplu (publicat 2026-12-25)
-- [todo] alergeni-produse-panificatie | alergeni în pâine și prăjituri | oricând | cei 14 alergeni UE, unde apar în panificație, cum întrebi la cumpărare
+- [done] alergeni-produse-panificatie | alergeni în pâine și prăjituri | oricând | cei 14 alergeni UE, unde apar în panificație, cum întrebi la cumpărare (publicat 2026-12-28)
 - [todo] tort-de-botez-brasov | tort de botez Brașov | oricând | idei, culori, mărime după invitați, termen, cum comanzi
 - [done] tort-de-nunta-brasov | tort de nuntă Brașov | 01-06 | etaje, porții, degustare, termen, tort + Candy Bar (publicat 2026-12-02)
 - [todo] tort-pentru-copii-brasov | tort pentru copii Brașov | oricând | teme, decor, alergii, porții mici, ce să eviți
