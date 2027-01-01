@@ -10,7 +10,8 @@ candy-bar-evenimente-brasov, pretul-painii-brasov-2026, cozonac-craciun-brasov, 
 paine-integrala-vs-paine-alba, prajituri-la-comanda-brasov, prajituri-craciun-revelion-brasov,
 tort-de-nunta-brasov, prajituri-de-post, pasca-de-paste-brasov, cozonac-de-paste-brasov,
 cum-pastrezi-painea-proaspata, se-poate-congela-painea, cum-recunosti-painea-proaspata, paine-de-secara,
-paine-pe-vatra-vs-paine-la-tava, maia-vs-drojdie, alergeni-produse-panificatie, tort-de-botez-brasov
+paine-pe-vatra-vs-paine-la-tava, maia-vs-drojdie, alergeni-produse-panificatie, tort-de-botez-brasov,
+tort-pentru-copii-brasov
 
 ## Coadă
 - [done] prajituri-craciun-revelion-brasov | prăjituri de Crăciun și Revelion Brașov | 11-12 | ce prăjituri se comandă de sărbători, termene, câte pentru o masă festivă (publicat 2026-12-01)
@@ -23,7 +24,7 @@ paine-pe-vatra-vs-paine-la-tava, maia-vs-drojdie, alergeni-produse-panificatie, 
 - [done] alergeni-produse-panificatie | alergeni în pâine și prăjituri | oricând | cei 14 alergeni UE, unde apar în panificație, cum întrebi la cumpărare (publicat 2026-12-28)
 - [done] tort-de-botez-brasov | tort de botez Brașov | oricând | idei, culori, mărime după invitați, termen, cum comanzi (publicat 2027-01-01)
 - [done] tort-de-nunta-brasov | tort de nuntă Brașov | 01-06 | etaje, porții, degustare, termen, tort + Candy Bar (publicat 2026-12-02)
-- [todo] tort-pentru-copii-brasov | tort pentru copii Brașov | oricând | teme, decor, alergii, porții mici, ce să eviți
+- [done] tort-pentru-copii-brasov | tort pentru copii Brașov | oricând | teme, decor, alergii, porții mici, ce să eviți (publicat 2027-01-01)
 - [todo] tort-cu-poza | tort cu poză | oricând | cum funcționează imprimarea pe tort, ce poze merg, cum o trimiți pe WhatsApp
 - [todo] fondant-vs-crema-tort | tort cu fondant sau cu cremă | oricând | aspect, gust, rezistență la căldură, transport
 - [todo] cum-transporti-un-tort | cum transporți un tort | 05-09 | mașină, temperatură, cutie, tort pe etaje
